@@ -1,6 +1,7 @@
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from app.api.v1.routes.imports import router as imports_router
 
 app = FastAPI(
     title="AIBS API",
@@ -27,3 +28,5 @@ async def health_check():
         "application": "AIBS",
         "version": "0.1.0",
     }
+
+app.include_router(imports_router, prefix="/api/v1")

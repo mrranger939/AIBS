@@ -94,3 +94,6 @@ storage/
 
 # docs
 docs/problemo.md
+
+# Local financial data
+/vault/
